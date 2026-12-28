@@ -1,4 +1,4 @@
-﻿# stable-chain-patterns-lean4
+# stable-chain-patterns-lean4
 
 Lean 4 (`v4.34.1`) pure-Mathlib formalization for *Stable Consecutive Permutation Patterns on Multiset Words* (Concept DOI `10.5281/zenodo.22568329`).
 

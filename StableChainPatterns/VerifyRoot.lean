@@ -1,2 +1,2 @@
-﻿import Proofs.StableChainPatterns.SC_A1_ClustersAndCharacterization
+import Proofs.StableChainPatterns.SC_A1_ClustersAndCharacterization
 import Proofs.StableChainPatterns.SC_ASM_JointFiniteAndMain

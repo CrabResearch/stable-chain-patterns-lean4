@@ -1,1 +1,1 @@
-﻿import StableChainPatterns.VerifyRoot
+import StableChainPatterns.VerifyRoot

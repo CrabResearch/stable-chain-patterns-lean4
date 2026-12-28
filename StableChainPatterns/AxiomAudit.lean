@@ -1,4 +1,4 @@
-﻿import Proofs.StableChainPatterns.SC_ASM_JointFiniteAndMain
+import Proofs.StableChainPatterns.SC_ASM_JointFiniteAndMain
 
 #print axioms Proofs.StableChainPatterns.SC_ASM.sc_thm_joint
 #print axioms Proofs.StableChainPatterns.SC_ASM.sc_prop_jointfailure

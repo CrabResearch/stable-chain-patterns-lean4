@@ -1,4 +1,4 @@
-﻿name = "stable_chain_patterns"
+name = "stable_chain_patterns"
 version = "0.1.0"
 defaultTargets = ["StableChainPatterns", "ProofsStableChainPatterns"]
 
